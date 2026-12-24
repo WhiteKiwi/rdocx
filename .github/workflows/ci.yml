@@ -653,7 +653,7 @@ jobs:
     name: Supply chain
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0 · cargo-deny reads the same RustSec advisory database as cargo-audit, and
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       # additionally honours the documented exceptions in deny.toml and checks
       # licences, banned crates and source registries. Running audit-check as
       # well would duplicate the advisory scan, re-report the exceptions
